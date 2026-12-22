@@ -1,14 +1,30 @@
+# Datasets and generated outputs
 data/
+data_*/
+datasets/
 processed/
+processed_*/
 models/
+models_*/
 logs/
+logs_*/
 
-.ipynb_checkpoints/
+# Python virtual environments
+.venv/
+venv/
+env/
+
+# Python cache
 __pycache__/
 *.pyc
+*.pyo
 
+# Jupyter Notebook checkpoints
+.ipynb_checkpoints/
+
+# Environment variables
 .env
 
-logs_urfd_le2i/
-models_urfd_le2i/
-processed_urfd_le2i/
+# macOS system files
+.DS_Store
+__MACOSX/
